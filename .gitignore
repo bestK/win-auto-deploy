@@ -1,0 +1,47 @@
+# Go 编译生成的二进制文件和目录
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go 特定的工作目录
+/bin/
+/pkg/
+
+# Go 构建和依赖缓存
+.go/
+
+# Go 工作区文件
+go.work
+
+# 测试缓存
+*.test
+*.tmp
+coverage.txt
+coverage.html
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# 依赖管理
+vendor/
+
+# 环境变量和本地配置
+.env
+.env.local
+*.local
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
